@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <title>ВШИТиАС Динозаврик</title>
+</head>
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <div class="container">
+        <h1 class="header_title">Играть в ВШИТАС Динозаврика</h1>
+        <p class="header_subtitle">
+          Данная игра разработанна - как крусовая работа. Игра поддерживает мобильные устройства. Для того, чтобы начать игру, просто прыгните (пробел). Для старта игры на мобильных устройствах, просто нажмите на экран.
+        </p>
+      </div>
+    </header>
+    <main class="main">
+      <div class="container">
+        <div class="runner">
+          <div class="game-container">
+            <canvas id="gameCanvas" width="700" height="400"></canvas>
+
+            <!-- Стартовый экран -->
+            <div id="startMenu" class="menu start-menu">
+              <p>НАЧАТЬ НОВУЮ ИГРУ</p>
+              <button id="startButton">Старт</button>
+            </div>
+
+            <!-- Экран паузы -->
+            <div id="pauseMenu" class="menu pause-menu hidden">
+              <h2>ПАУЗА</h2>
+              <button id="resumeButton">Продолжить</button>
+              <button id="restartButton">Заново</button>
+            </div>
+
+            <!-- Экран окончания игры -->
+            <div id="gameOverMenu" class="menu gameover-menu hidden">
+              <h2>Игра окончена</h2>
+              <p>Ваш счёт: <span id="finalScore">0</span></p>
+              <button id="restartButton2">Играть снова</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="helper">
+          <p class="helper_title">или просто нажмите на</p>
+          <div class="helper_space">пробел</div>
+        </div>
+      </div>
+
+    </footer>
+  </div>
+</body>
+<script src="main.js"></script>
+</html>
